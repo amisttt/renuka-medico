@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renuka Medico – Since 1991</title>
+  <meta name="description" content="Renuka Medico – Get flat 22% off on medicines. Cash on delivery, express delivery, easy returns. Order via WhatsApp." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+<header id="navbar" class="navbar">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="/" class="nav-logo" aria-label="Renuka Medico Home">
+      <img src="assets/logo.png" alt="Renuka Medico Logo" class="nav-logo-img" />
+      <div class="nav-logo-text">
+        <span class="nav-brand">Renuka Medico</span>
+        <span class="nav-since">Since 1991</span>
+      </div>
+    </a>
+
+    <!-- Desktop search -->
+    <div class="nav-search-wrap">
+      <div class="nav-search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" placeholder="Search offers" class="search-input" aria-label="Search offers" />
+      </div>
+    </div>
+
+    <!-- Desktop actions -->
+    <div class="nav-actions">
+      <button type="button" class="btn-outline" id="contactBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.38 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Contact Us
+      </button>
+      <a href="https://wa.me/917700991918" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button type="button" class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span class="ham-icon ham-open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </span>
+      <span class="ham-icon ham-close" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- Mobile search -->
+  <div class="mobile-search-wrap">
+    <div class="nav-search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" placeholder="Search offers" class="search-input" aria-label="Search offers" />
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button type="button" class="mobile-menu-btn" id="mobileContactBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.38 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Contact Us
+    </button>
+    <a href="https://wa.me/917700991918" target="_blank" rel="noopener noreferrer" class="mobile-menu-wa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      WhatsApp Us
+    </a>
+  </div>
+</header>
+
+<!-- Navbar spacer -->
+<div class="nav-spacer"></div>
+
+<!-- ═══════════════════════════ HERO CAROUSEL ═══════════════════════════ -->
+<section class="hero gradient-hero" id="heroSection" aria-label="Hero carousel">
+  <div class="hero-inner" id="heroContent">
+
+    <!-- Slide content -->
+    <div class="hero-text">
+      <span class="hero-tag" id="heroTag">LIMITED OFFER</span>
+      <h1 class="hero-heading">
+        <span id="heroHeading">Get Flat 22% Off</span>
+        <span class="hero-highlight" id="heroHighlight"> on Medicines*</span>
+      </h1>
+      <p class="hero-sub" id="heroSub">Order now and save more on all branded medicines.</p>
+      <a href="https://wa.me/917700991918" class="btn-primary" id="heroCta">Order Now</a>
+    </div>
+
+    <div class="hero-img-wrap">
+      <img src="assets/hero.png" alt="Medicine products" class="hero-img" id="heroImg" loading="eager" />
+    </div>
+  </div>
+
+  <!-- Prev / Next -->
+  <button type="button" class="carousel-arrow carousel-prev" id="heroPrev" aria-label="Previous slide">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button type="button" class="carousel-arrow carousel-next" id="heroNext" aria-label="Next slide">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+
+  <!-- Dots -->
+  <div class="carousel-dots" role="tablist" aria-label="Carousel navigation">
+    <button type="button" class="dot dot-active" data-slide="0" aria-label="Slide 1" role="tab" aria-selected="true"></button>
+    <button type="button" class="dot" data-slide="1" aria-label="Slide 2" role="tab" aria-selected="false"></button>
+    <button type="button" class="dot" data-slide="2" aria-label="Slide 3" role="tab" aria-selected="false"></button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ DEALS SECTION ═══════════════════════════ -->
+<section id="deals" class="section-deals">
+  <div class="container section-reveal">
+    <div class="section-head">
+      <h2 class="section-title">Top Deals on Top Brands</h2>
+      <p class="section-sub">Exclusive savings on your favourite health &amp; wellness products</p>
+    </div>
+
+    <div class="deals-grid">
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/cetaphil.jpg" alt="Cetaphil" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 18% off</span>
+          <h3 class="deal-brand">Cetaphil</h3>
+          <p class="deal-desc">Gentle skincare for all skin types</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/cetaphil.jpg" alt="Cetaphil" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 18% off</span>
+          <h3 class="deal-brand">Cetaphil</h3>
+          <p class="deal-desc">Gentle skincare for all skin types</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/cetaphil.jpg" alt="Cetaphil" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 18% off</span>
+          <h3 class="deal-brand">Cetaphil</h3>
+          <p class="deal-desc">Gentle skincare for all skin types</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-img-wrap"><img src="assets/muscleblaze.jpg" alt="MuscleBlaze" loading="lazy" /></div>
+        <div class="deal-body">
+          <span class="deal-badge">Upto 20% off</span>
+          <h3 class="deal-brand">MuscleBlaze</h3>
+          <p class="deal-desc">Whey protein, mass gainers &amp; more</p>
+          <button type="button" class="btn-shop">Shop Now</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ TRUST STRIP ═══════════════════════════ -->
+<section class="section-trust gradient-trust">
+  <div class="container section-reveal">
+    <p class="trust-eyebrow">Only on Renuka Medico</p>
+    <div class="trust-grid">
+
+      <div class="trust-card">
+        <div class="trust-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="trust-icon"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>
+        </div>
+        <h3 class="trust-title">Cash on Delivery</h3>
+        <p class="trust-desc">On all your orders</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="trust-icon"><rect width="16" height="13" x="1" y="7" rx="2"/><path d="M23 11a7 7 0 0 0-14 0v5"/><path d="M17 16v5"/><path d="M13 16v5"/></svg>
+        </div>
+        <h3 class="trust-title">Express Delivery</h3>
+        <p class="trust-desc">Free* and fast in your city</p>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="trust-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </div>
+        <h3 class="trust-title">Easy Returns</h3>
+        <p class="trust-desc">No questions asked</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+<section class="section-testimonials">
+  <div class="container section-reveal">
+    <div class="section-head">
+      <h2 class="section-title">See What Our Customers</h2>
+      <h2 class="section-title">Have to Say About Us</h2>
+    </div>
+
+    <div class="testi-grid">
+
+      <div class="testi-card">
+        <svg class="testi-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text">"I recently tried ordering medicines online from Renuka Medico and to my surprise the delivery was very quick!!! Also medicine was packed carefully and delivered on time. Highly recommend!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AM</div>
+          <div>
+            <div class="testi-name">Amit</div>
+            <div class="testi-loc">Kolkata</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <svg class="testi-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="#facc15" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text">"Have purchased medicines from nearby chemists in the past and was not really aware about the whole online ordering process. Tried Renuka Medico and it was a great experience. Will order again!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RD</div>
+          <div>
+            <div class="testi-name">Rajdeep</div>
+            <div class="testi-loc">Delhi</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ ORDER FORM ═══════════════════════════ -->
+<section id="order" class="section-order">
+  <div class="container-sm section-reveal" id="orderReveal">
+    <div class="section-head">
+      <h2 class="section-title">ORDER &amp; AVAIL MAX DISCOUNTS</h2>
+      <p class="section-sub">OR YOU CAN ORDER VIA</p>
+      <a href="https://wa.me/917700991918" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top:12px;display:inline-flex;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+
+    <div class="order-card">
+
+      <!-- Success state (hidden by default) -->
+      <div class="order-success" id="orderSuccess" style="display:none;" aria-live="polite">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="56" height="56" class="success-icon"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <h3 class="success-title">Thank you!</h3>
+        <p class="success-sub">We'll get in touch with you soon.</p>
+      </div>
+
+      <!-- Form -->
+      <form id="orderForm" class="order-form" novalidate>
+
+        <div class="field-wrap">
+          <div class="input-wrap">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <input type="text" id="fieldName" name="name" placeholder="your name" class="form-input" autocomplete="name" />
+          </div>
+          <p class="field-error" id="errName" aria-live="polite"></p>
+        </div>
+
+        <div class="field-wrap">
+          <div class="input-wrap">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.38 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <input type="tel" id="fieldPhone" name="phone" placeholder="phone number" class="form-input" autocomplete="tel" />
+          </div>
+          <p class="field-error" id="errPhone" aria-live="polite"></p>
+        </div>
+
+        <div class="field-wrap">
+          <div class="input-wrap input-wrap-ta">
+            <svg class="input-icon input-icon-ta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <textarea id="fieldMsg" name="message" placeholder="drop a message" rows="4" class="form-input form-textarea"></textarea>
+          </div>
+          <p class="field-error" id="errMsg" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">
+          <svg class="spin-icon" id="spinIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="display:none;"><path d="M21 12a9 9 0 1 1-6.22-8.56"/></svg>
+          <span id="submitLabel">SUBMIT</span>
+        </button>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-grid container">
+
+    <div class="footer-col">
+      <h3 class="footer-heading">Contact Us</h3>
+      <div class="footer-links">
+        <a href="tel:+917700991918" class="footer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.38 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 7700991918
+        </a>
+        <a href="tel:+919892676807" class="footer-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.38 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.94 5.94l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 9892676807
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col footer-col-center">
+      <h3 class="footer-heading">Follow Us</h3>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/renuka_medico/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col footer-col-right">
+      <img src="assets/logo.png" alt="Renuka Medico" class="footer-logo" />
+      <div class="footer-brand">Renuka Medico</div>
+      <div class="footer-since">Since 1991</div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span id="footerYear">Copyright 2025 Renuka Medico</span>
+    <a href="https://caffeine.ai" target="_blank" rel="noopener noreferrer" class="footer-built">
+      Built with
+      <svg viewBox="0 0 24 24" fill="oklch(0.65 0.18 145)" stroke="none" width="12" height="12" style="margin:0 3px;"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      using caffeine.ai
+    </a>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════ FLOATING WHATSAPP ═══════════════════════════ -->
+<a href="https://wa.me/917700991918" target="_blank" rel="noopener noreferrer" class="fab-wa" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
